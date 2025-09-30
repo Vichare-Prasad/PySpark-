@@ -1,2 +1,0 @@
-username = prasad
-password = vichare02
